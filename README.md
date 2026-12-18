@@ -46,7 +46,7 @@ Use this repo as a starting point for your own bot: clone it, add your token, an
 ### 2. Clone and install
 
 ```bash
-git clone https://github.com/lenvo/nxo-python-starter.git
+git clone https://github.com/nxocc/nxo-python-starter.git
 cd nxo-python-starter
 
 python -m venv .venv
