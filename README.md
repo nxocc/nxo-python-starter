@@ -9,7 +9,7 @@ Slash commands, cogs and modern **Components V2** messages – no embeds.
 [![discord.py](https://img.shields.io/badge/discord.py-2.6%2B-5865F2?style=flat-square&logo=discord&logoColor=white)](https://github.com/Rapptz/discord.py)
 [![License](https://img.shields.io/badge/License-MIT-7C5CFF?style=flat-square)](LICENSE)
 
-[Website](https://nxoc.de) · [Discord](https://discord.gg/noxcc)
+[Website](https://nxoc.de) · [Discord](https://discord.gg/nxocc)
 
 </div>
 
@@ -171,7 +171,7 @@ Only `title` and `body` are required. It returns a `LayoutView` you pass as `vie
 Need help or want to share what you built?
 
 - Website: [nxoc.de](https://nxoc.de)
-- Discord: [discord.gg/noxcc](https://discord.gg/noxcc)
+- Discord: [discord.gg/noxcc](https://discord.gg/nxocc)
 
 ## License
 
